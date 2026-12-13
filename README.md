@@ -20,6 +20,17 @@ Okul geri bildirim uygulamasının tarayıcı prototipi. Aydınlık/karanlık te
 
 ## Yapay zekâ ayarı
 
+## Yapay zekâ ayarı (Kendi API anahtarını ekleme)
+
+Bu projede güvenlik nedeniyle hazır API anahtarı bulunmaz. Yapay zekâ sohbet asistanını çalıştırmak için kendi ücretsiz Gemini API anahtarını tanımlaman gerekir:
+
+1. [Google AI Studio](https://aistudio.google.com/) adresine gir ve **Get API key** bölümünden yeni bir anahtar oluştur.
+2. Proje klasöründeki `.env.example` dosyasının adını `.env` olarak değiştir (veya kopyasını `.env` adıyla oluştur).
+3. `.env` dosyasını bir metin düzenleyiciyle aç ve içine kendi anahtarını şu şekilde yaz:
+
+```env
+GEMINI_API_KEY=BURAYA_KENDI_API_ANAHTARINI_YAZ
+GEMINI_MODEL=gemini-2.5-flash
 Anahtar `.env` dosyasında tanımlıdır:
 
 ```
