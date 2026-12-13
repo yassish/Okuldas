@@ -29,20 +29,3 @@ Bu projede güvenlik nedeniyle hazır API anahtarı bulunmaz. Yapay zekâ sohbet
 ```env
 GEMINI_API_KEY=BURAYA_KENDI_API_ANAHTARINI_YAZ
 GEMINI_MODEL=gemini-2.5-flash
-
-##Dosyalar
-server.js — statik sunucu + /api/chat Gemini köprüsü
-
-prototype/index.html — tüm uygulama (HTML/CSS/JS)
-
-prototype/okuldas-logo-user.png — aydınlık tema logosu
-
-prototype/okuldas-logo-dark.png — karanlık tema logosu
-
-prototype/okuldas-logo.svg — vektörel logo
-
-prototype/README.md — özellikler ve prototip sınırları
-
-.env.example — anahtar şablonu
-
-baslat.cmd — Windows başlatıcı
