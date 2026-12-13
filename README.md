@@ -29,10 +29,3 @@ Bu projede güvenlik nedeniyle hazır API anahtarı bulunmaz. Yapay zekâ sohbet
 ```env
 GEMINI_API_KEY=BURAYA_KENDI_API_ANAHTARINI_YAZ
 GEMINI_MODEL=gemini-2.5-flash
-
-## Demo giriş kodları
-
-| Rol | Davet kodu |
-| --- | --- |
-| Öğrenci | `GELECEK-OGRENCI` |
-| Okul ekibi | `GELECEK-EKIP` |
